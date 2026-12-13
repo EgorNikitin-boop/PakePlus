@@ -1,15 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <title>Title</title>
-        <link rel="stylesheet" href="styles.css" />
-        <script src="script.js"></script>
-    </head>
-    <body>
-        <h1 class="title">Hello World</h1>
-        <div id="mainDiv">Hello Div</div>
-        <br />
-        <button onclick="buttonClicked()">Click me</button>
-    </body>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Змейка 🐍</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-wrapper">
+        <canvas id="game" width="800" height="800"></canvas>
+
+        <!-- Верхняя панель: счёт и время -->
+        <div id="ui">
+            <span>Счёт: <span id="score">0</span></span>
+            <span>Время: <span id="time">00:00</span></span>
+        </div>
+
+        <!-- Плашка рекордов -->
+        <div id="records">
+            <div class="records-title">🏆 Рекорды</div>
+            <div class="records-row">
+                <span>Лучший счёт:</span>
+                <span id="best">0</span>
+            </div>
+            <div class="records-row">
+                <span>Лучшее время:</span>
+                <span id="bestTime">00:00</span>
+            </div>
+            <div class="records-row">
+                <span>Игр сыграно:</span>
+                <span id="gamesPlayed">0</span>
+            </div>
+        </div>
+
+        <!-- Оверлей старт/конец -->
+        <div id="overlay">
+            <h1>🐍 Змейка</h1>
+            <p>Управление: <b>стрелки</b> или <b>WASD</b></p>
+            <p>Нажмите <b>пробел</b> или кликните, чтобы начать</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
 </html>
